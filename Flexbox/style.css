@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    width: 80%;
+    height: 500px;
+    margin: 0 auto;
+    padding: 5px;
+    gap: 5px;
+    border: 2px solid black;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+.item{
+    border: 3px solid gray;
+    width: 100px;
+    height: 100px;
+}

@@ -1,0 +1,25 @@
+#container1 .natureimage{
+    height: 180px;
+    margin: 5px;
+}
+#natureimg1{
+    width: 400px;
+    border-radius: 18px;
+}
+#natureimg2{
+    width: 180px;
+    object-fit: cover;
+}
+#natureimg3{
+    border-radius: 100px;
+    width:  180px;
+    object-fit: cover;
+}
+.imgsearch{
+    margin-top: 10px;
+    font-size: 18px;
+    transition: .1s;
+}
+.imgsearch:hover{
+    opacity: .8;
+}

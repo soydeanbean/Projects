@@ -1,0 +1,121 @@
+:root{
+    --defaultmargin: 10px;
+    --defaultpadding: 10px;
+    --subscribecolor: red;
+    --joincolor: royalblue;
+    --tweetcolor: aqua;
+    --hovercolor: pink;
+    --buybuttoncolor: yellow;
+    --addtocartbuttoncolor: orange;
+}
+#subscribe{
+    background-color: var(--subscribecolor);
+    border-color: var(--subscribecolor);
+    font-weight: bold;
+    color: white;
+    border-radius: 5px;
+    text-transform: uppercase;
+    --buttoncolor: var(--subscribecolor);
+}
+#join{
+    background-color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    border-color: var(--joincolor);
+    color: var(--joincolor);
+    --buttoncolor: var(--joincolor);
+}
+#tweet{
+    background-color: var(--tweetcolor);
+    border-color: var(--tweetcolor);
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    --buttoncolor: var(--tweetcolor);
+}
+
+#hoverbutton{
+    background-color: var(--hovercolor);
+    border: 1px solid;
+    border-radius: 10px;
+    margin: var(--defaultmargin);
+    padding: var(--defaultpadding);
+    font-weight: bold;
+    box-shadow: 5px 5px 5px black;
+    cursor: pointer;
+    transition: 0.1s;
+}
+#hoverbutton:hover{
+    background-color: palevioletred;
+    transform: translateY(-2px);
+}
+#hoverbutton:active{
+    transform: translateY(4px);
+    box-shadow: 1px 1px 2px black;
+    filter: brightness(0.9);
+    opacity: 0.7;
+}
+
+#subscribe:hover{
+    background-color: white;
+    color: var(--subscribecolor);
+}
+#join:hover{
+    background-color: var(--joincolor);
+    color: white;
+}
+#tweet:hover{
+    background-color: white;
+    color: var(--tweetcolor);
+}
+.button{
+    border: 1px solid;
+    margin-top: var(--defaultmargin);
+    margin-left: var(--defaultmargin);
+    padding: var(--defaultpadding);
+    font-size: 18px;
+    box-shadow: 5px 5px 10px color-mix(in srgb, var(--buttoncolor), black 40%);
+    cursor: pointer;
+    transition: 0.1s;
+}
+.button:hover{
+    transform: translateY(-2px);
+}
+.button:active{
+    transform: translateY(4px);
+    box-shadow: 1px 1px 2px;
+    filter: brightness(0.9);
+    opacity: 0.7;
+}
+#buybutton{
+    background-color: var(--buybuttoncolor);
+    --buttoncolor: var(--buybuttoncolor);
+}
+#addtocartbutton{
+    background-color: var(--addtocartbuttoncolor);
+    --buttoncolor: var(--addtocartbuttoncolor)
+}
+.amazonbutton{
+    border: 1px solid;
+    border-radius: 10px;
+    margin: 5px;
+    padding: var(--defaultpadding);
+    padding-right: 20px;
+    padding-left: 20px;
+    font-weight: bold;
+    font-style: italic;
+    transition: 0.1s;
+    box-shadow: 5px 5px 5px color-mix(in srgb, var(--buttoncolor), black 40%);
+}
+.amazonbutton:hover{
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+.amazonbutton:active{
+    transform: translateY(4px);
+    box-shadow: 1px 1px 2px;
+    filter: brightness(0.9);
+    opacity: 0.7;
+}

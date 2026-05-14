@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.defcontainer{
+    background-color: rgba(128, 128, 128, 0.473);
+}
+.gridcontainer p{
+    background-color: aqua;
+}
+.gridcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 20px 20px;
+    column-gap: 5px;
+    row-gap: 5px;
+    padding: 5px;
+}
